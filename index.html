@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>アプリのサポート</title>
+<style>
+  :root { --ink:#2b3350; --sub:#6b7280; --bg:#f7f7f9; --card:#fff; --accent:#4f6b9e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8eaf2; --sub:#9ca3af; --bg:#14161d; --card:#1e222c; --accent:#93a9d1; }
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family:-apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.8;
+  }
+  .wrap { max-width:640px; margin:0 auto; padding:56px 20px 80px; }
+  h1 { font-size:1.5rem; letter-spacing:.02em; }
+  .lead { color:var(--sub); margin-top:8px; font-size:.95rem; }
+  ul { list-style:none; margin-top:32px; }
+  li { margin-bottom:14px; }
+  a.card {
+    display:block; background:var(--card); border-radius:14px; padding:20px 24px;
+    text-decoration:none; color:var(--ink);
+  }
+  a.card:hover { opacity:.85; }
+  .name { font-weight:600; }
+  .desc { color:var(--sub); font-size:.9rem; margin-top:4px; }
+  footer { margin-top:48px; color:var(--sub); font-size:.8rem; }
+  a.mail { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>アプリのサポート</h1>
+  <p class="lead">各アプリのご案内とお問い合わせ先です。</p>
+
+  <ul>
+    <li>
+      <a class="card" href="./ritomasu-chan/">
+        <div class="name">リトマスちゃん</div>
+        <div class="desc">やりたくないことに、そっと当ててみる</div>
+      </a>
+    </li>
+  </ul>
+
+  <footer>
+    お問い合わせ: <a class="mail" href="mailto:5newold111@gmail.com">5newold111@gmail.com</a>
+  </footer>
+</div>
+</body>
+</html>
